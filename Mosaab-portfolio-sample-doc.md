@@ -1,8 +1,13 @@
-# titles
+# Table of Content
+1. [Title 1](#Title-of-the-document)
+2. [My topic subtitle](#My-topic-subtitle)
+
+
+# Title of the document
 ## sub-titles
 here is my documentation
 
-| column 1 | column 2 | column 3| column 4|
+| column 1 | column 2 | column 3 | column 4 |
 --- | --- | --- | ---
 
 | col1 | col2 | col3|
